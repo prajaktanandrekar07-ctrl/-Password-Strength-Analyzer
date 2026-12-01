@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    width: 450px;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+h1 {
+    color: #243b55;
+    margin-bottom: 12px;
+}
+
+p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.input-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 13px 45px 13px 13px;
+    border: 1px solid #aaa;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 7px;
+    padding: 12px;
+}
+
+.input-box button {
+    background: #243b55;
+    color: white;
+}
+
+.eye-btn {
+    position: absolute;
+    right: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    background: transparent;
+    border: none;
+    color: #243b55;
+    cursor: pointer;
+}
+
+.eye-btn svg {
+    display: block;
+}
+
+.check-btn {
+    width: 100%;
+    margin-top: 15px;
+    background: #007bff;
+    color: white;
+    font-size: 16px;
+}
+
+.strength-section {
+    margin-top: 25px;
+}
+
+#strength {
+    margin: 12px;
+}
+
+.progress {
+    background: #ddd;
+    height: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progress-bar {
+    height: 100%;
+    width: 0%;
+    transition: 0.3s;
+    background: #28a745;
+}
+
+.suggestions {
+    text-align: left;
+    margin-top: 25px;
+}
+
+.suggestions h3 {
+    margin-bottom: 12px;
+}
+
+.suggestions ul {
+    padding-left: 20px;
+    color: #555;
+}
+
+.suggestions li {
+    margin-bottom: 8px;
+}
+
+.generate-btn {
+    width: 100%;
+    margin-top: 25px;
+    background: #28a745;
+    color: white;
+    font-size: 15px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
